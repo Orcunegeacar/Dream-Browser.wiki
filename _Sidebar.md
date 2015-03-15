@@ -1,1 +1,0 @@
-# Hello! Wanna download app? Press here!
